@@ -296,7 +296,7 @@ GEO3 = [
      ("lr","Liberia",["liberia","liberian"]),
      ("sl","Sierra Leone",["sierra leone"]),
      ("gn","Guinea",["guinea conakry","guinean"]),
-     ("cm","Cameroon",["cameroon","cameroonian","baka"]),
+     ("cm","Cameroon",["cameroon","cameroonian","baka people","baka pygmies","peuple baka"]),
    ]),
    ("africa-c", "Central Africa", [
      ("cd","DR Congo",["democratic republic of congo","drc","congolese","kivu","batwa"]),
@@ -328,11 +328,12 @@ GEO3 = [
      ("us-pnw","US Pacific Northwest",["yakama","nez perce","puyallup","lummi","columbia river treaty","klamath"]),
      ("us-e","US East & South",["cherokee","seminole","lumbee","penobscot","wampanoag","mashpee"]),
      ("us-hi","Hawai'i",["native hawaiian","kanaka maoli","mauna kea","hawaii"]),
+     ("us-ca","California & Great Basin",["california","nevada","yurok","karuk","paiute","pomo","miwok","chumash","tongva","kumeyaay","thacker pass","western shoshone"]),
    ]),
    ("na-ca", "Canada", [
      ("ca-bc","British Columbia",["british columbia","wet'suwet'en","haida","coastal gitxsan","secwepemc"]),
      ("ca-pr","Prairies",["alberta","saskatchewan","manitoba","treaty 8","treaty 6"]),
-     ("ca-on","Ontario & Quebec",["ontario first nation","quebec","grassy narrows","innu","cree quebec","atikamekw"]),
+     ("ca-on","Ontario & Quebec",["ontario","quebec","québec","grassy narrows","innu","cree quebec","atikamekw"]),
      ("ca-n","Northern Canada",["nunavut","northwest territories","yukon","inuit nunangat","dene"]),
      ("ca-at","Atlantic Canada",["mi'kmaq","nova scotia","new brunswick","newfoundland","innu labrador"]),
    ]),
@@ -343,27 +344,29 @@ GEO3 = [
  ]),
  ("americas-s", "Latin America & Caribbean", [
    ("la-amz", "Amazon Basin", [
-     ("br-amz","Brazilian Amazon",["yanomami","munduruku","kayapó","xingu","terra indígena","amazônia","rondônia","pará"]),
+     ("br-amz","Brazilian Amazon",["yanomami","munduruku","kayapó","xingu","rondônia","pará","roraima","amapá","brazilian amazon","amazônia legal","vale do javari"]),
      ("pe-amz","Peruvian Amazon",["loreto","ucayali","madre de dios","awajún","shipibo","kakataibo"]),
      ("co-amz","Colombian Amazon",["amazonas colombia","putumayo","caquetá"]),
      ("ec-amz","Ecuadorian Amazon",["yasuní","waorani","sarayaku","sucumbíos","achuar"]),
-     ("bo-amz","Bolivian Amazon",["tipnis","beni","chiquitano","bolivian amazon"]),
+     ("bo-amz","Bolivian Amazon",["tipnis","departamento del beni","el beni","chiquitano","bolivian amazon"]),
      ("ve-amz","Venezuelan Amazon",["arco minero","amazonas venezuela","pemón"]),
    ]),
    ("la-and", "Andes & Southern Cone", [
      ("cl","Chile",["chile","chilean","mapuche","araucanía","wallmapu"]),
-     ("ar","Argentina",["argentina","argentine","patagonia","qom","wichí"]),
+     ("ar","Argentina",["argentina","argentine","patagonia","pueblo qom","comunidad qom","qom people","wichí"]),
      ("pe","Peru",["peru","peruvian","quechua","aymara peru"]),
      ("bo","Bolivia",["bolivia","bolivian","aymara","quechua bolivia"]),
      ("py","Paraguay",["paraguay","ayoreo","chaco paraguayo"]),
      ("uy","Uruguay",["uruguay"]),
+     ("co","Colombia",["colombia","colombian","colombiana","cauca","la guajira","chocó","arhuaco","kogui","misak"]),
+     ("ec","Ecuador",["ecuador","ecuadorian","ecuatoriana","conaie","cotopaxi","shuar"]),
    ]),
    ("la-ca", "Central America", [
      ("gt","Guatemala",["guatemala","guatemalan","ixil","k'iche'","q'eqchi'"]),
      ("hn","Honduras",["honduras","garífuna","lenca","berta cáceres"]),
      ("ni","Nicaragua",["nicaragua","miskito","bosawás"]),
      ("cr","Costa Rica",["costa rica","bribri","térraba"]),
-     ("pa","Panama",["panama","guna","ngäbe","emberá"]),
+     ("pa","Panama",["panama","guna yala","gunadule","guna people","ngäbe","emberá"]),
      ("bz","Belize",["belize","maya belize"]),
      ("sv","El Salvador",["el salvador"]),
    ]),
@@ -371,10 +374,12 @@ GEO3 = [
      ("gy","Guyana",["guyana","wapichan","rupununi"]),
      ("sr","Suriname",["suriname","saamaka","maroon suriname","kaliña"]),
      ("gf","French Guiana",["guyane","french guiana","wayana"]),
+     ("ve","Venezuela",["venezuela","venezuelan","venezolana","warao","yukpa","delta amacuro"]),
      ("do","Caribbean islands",["dominica kalinago","caribbean indigenous","taino","haiti","jamaica","puerto rico"]),
    ]),
    ("la-br", "Brazil (other)", [
-     ("br-ne","Brazil northeast & cerrado",["cerrado","bahia indígena","maranhão","quilombola","pataxó","guarani-kaiowá","mato grosso do sul"]),
+     ("br-ne","Brazil northeast & cerrado",["cerrado","bahia","maranhão","quilombola","pataxó","ceará","pernambuco","tocantins","piauí"]),
+     ("br-s","Brazil south & southeast",["rio grande do sul","santa catarina","paraná","são paulo","rio de janeiro","espírito santo","minas gerais","mato grosso do sul","kaingang","xokleng","guarani mbya","guarani-kaiowá"]),
    ]),
  ]),
  ("asia-s", "South Asia", [
@@ -395,7 +400,7 @@ GEO3 = [
  ("asia-se", "Southeast Asia", [
    ("se-mar", "Maritime Southeast Asia", [
      ("id","Indonesia",["indonesia","indonesian","masyarakat adat","papua","west papua","kalimantan","dayak","sulawesi","sumatra","mentawai"]),
-     ("ph","Philippines",["philippines","filipino","lumad","igorot","mindanao","cordillera","ancestral domain"]),
+     ("ph","Philippines",["philippines","filipino","lumad","igorot","mindanao","cordillera administrative region","ancestral domain"]),
      ("my","Malaysia",["malaysia","sarawak","sabah","penan","orang asli","bakun"]),
      ("tl","Timor-Leste",["timor-leste","east timor"]),
      ("pg-ind","Papua New Guinea",["papua new guinea","bougainville","porgera"]),
@@ -410,10 +415,10 @@ GEO3 = [
  ]),
  ("asia-e", "East & Central Asia", [
    ("ea-e", "East Asia", [
-     ("tw","Taiwan",["taiwan","原住民族","傳統領域","amis","atayal","bunun"]),
+     ("tw","Taiwan",["taiwan","原住民族","傳統領域","amis people","阿美族","atayal","bunun"]),
      ("jp","Japan",["japan","ainu","hokkaido","okinawa","ryukyu"]),
      ("cn","China",["china","tibet","tibetan","xinjiang","uyghur","inner mongolia","yunnan minority"]),
-     ("kr","Korea",["korea","korean"]),
+     ("kr","Korea",["korea"]),
      ("mn","Mongolia",["mongolia","mongolian","dukha","tsaatan"]),
    ]),
    ("ea-c", "Central Asia & Siberia", [
@@ -446,16 +451,16 @@ GEO3 = [
      ("ru","Russia (European)",["russia","russian federation"]),
      ("eu","European Union",["european union","european commission","brussels"]),
      ("uk","United Kingdom",["united kingdom","britain","scotland","wales"]),
-     ("es","Spain",["spain","spanish"]),
-     ("fr","France",["france","french"]),
-     ("de","Germany",["germany","german"]),
+     ("es","Spain",["spain"]),
+     ("fr","France",["france"]),
+     ("de","Germany",["germany"]),
    ]),
  ]),
  ("oceania", "Oceania", [
    ("oc-au", "Australia", [
-     ("au-n","Northern Australia",["northern territory","arnhem land","kimberley","juukan gorge","tiwi","gulf country"]),
-     ("au-w","Western Australia",["western australia","pilbara","noongar","yindjibarndi"]),
-     ("au-e","Eastern Australia",["queensland","new south wales","victoria aboriginal","wiradjuri","gunditjmara","adani","carmichael"]),
+     ("au-n","Northern Australia",["northern territory","arnhem land","kimberley","tiwi","gulf country","kakadu","cape york","torres strait"]),
+     ("au-w","Western Australia",["western australia","pilbara","noongar","yindjibarndi","juukan gorge","murujuga"]),
+     ("au-e","Eastern Australia",["queensland","new south wales","victorian","wiradjuri","gunditjmara","adani carmichael","carmichael mine"]),
      ("au-c","Central & South Australia",["south australia","adnyamathanha","arrernte","alice springs","olympic dam"]),
    ]),
    ("oc-nz", "Aotearoa New Zealand", [
@@ -901,27 +906,8 @@ def topics_for(text):
     return hits
 
 
-def places_for(text):
-    """Returns (regions, subregions, places). Naming a place implies the
-    subregion and region above it."""
-    regions, subs, places = [], [], []
-    for rid, _rl, sublist in GEO3_C:
-        for sid, _sl, plist in sublist:
-            for pid, _pl, terms in plist:
-                if not hit(text, terms):
-                    continue
-                if pid not in places:
-                    places.append(pid)
-                if sid not in subs:
-                    subs.append(sid)
-                if rid not in regions:
-                    regions.append(rid)
-    return (regions or ["unlocated"], subs or ["unlocated"], places or ["unlocated"])
-
-
 # ---------------------------------------------------------------- placement
-# Coordinates for the gazetteer, a table of named places, and the routine that
-# resolves a story to the most specific point it names.
+# Points for the taxonomy's regions, subregions and places.
 #
 # Nothing here decides what a story is ABOUT. That belongs to this feed's own
 # relevant() and topics_for(), and must never be shadowed by anything arriving
@@ -960,6 +946,7 @@ COORDS = {
  # --- places: North America ---
  "us-ak": [64.0, -152.0], "us-sw": [34.5, -110.0], "us-pl": [44.0, -100.0],
  "us-pnw": [46.5, -121.0], "us-e": [35.5, -80.0], "us-hi": [20.8, -156.3],
+ "us-ca": [38.5, -118.5],
  "ca-bc": [54.0, -125.0], "ca-pr": [52.0, -106.0], "ca-on": [49.0, -80.0],
  "ca-n": [64.0, -105.0], "ca-at": [46.5, -63.0],
  "mx-s": [17.0, -94.0], "mx-n": [28.5, -108.0],
@@ -967,11 +954,12 @@ COORDS = {
  "br-amz": [-4.5, -60.0], "pe-amz": [-6.0, -75.0], "co-amz": [-1.0, -72.0],
  "ec-amz": [-1.5, -76.5], "bo-amz": [-14.5, -65.0], "ve-amz": [5.0, -65.0],
  "cl": [-35.7, -71.5], "ar": [-38.4, -63.6], "pe": [-9.2, -75.0], "bo": [-16.3, -63.6],
- "py": [-23.4, -58.4], "uy": [-32.5, -55.8],
+ "py": [-23.4, -58.4], "uy": [-32.5, -55.8], "co": [4.0, -73.0], "ec": [-1.4, -78.4],
+ "ve": [7.0, -66.0],
  "gt": [15.8, -90.2], "hn": [15.2, -86.2], "ni": [12.9, -85.2], "cr": [9.7, -83.8],
  "pa": [8.5, -80.8], "bz": [17.2, -88.5], "sv": [13.8, -88.9],
  "gy": [4.9, -58.9], "sr": [3.9, -56.0], "gf": [3.9, -53.1], "do": [18.7, -70.2],
- "br-ne": [-10.0, -45.0],
+ "br-ne": [-10.0, -45.0], "br-s": [-24.0, -51.0],
  # --- places: South Asia ---
  "in-c": [21.5, 82.0], "in-ne": [26.0, 93.0], "in-s": [13.0, 77.5], "in-h": [32.0, 78.0],
  "bd": [23.7, 90.4], "np": [28.4, 84.1], "pk": [30.4, 69.3], "lk": [7.9, 80.8], "bt": [27.5, 90.4],
@@ -996,322 +984,44 @@ COORDS = {
  "arctic": [80.0, 0.0],
 }
 
-PRECISE = {
- # --- Ukraine & Russia ---
- "kyiv": ("Kyiv", 50.45, 30.52), "kiev": ("Kyiv", 50.45, 30.52),
- "kharkiv": ("Kharkiv", 49.99, 36.23), "odesa": ("Odesa", 46.48, 30.73),
- "odessa": ("Odesa", 46.48, 30.73), "lviv": ("Lviv", 49.84, 24.03),
- "dnipro": ("Dnipro", 48.46, 35.05), "zaporizhzhia": ("Zaporizhzhia", 47.84, 35.14),
- "kherson": ("Kherson", 46.64, 32.61), "mykolaiv": ("Mykolaiv", 46.98, 31.99),
- "donetsk": ("Donetsk", 48.02, 37.80), "luhansk": ("Luhansk", 48.57, 39.31),
- "donbas": ("Donbas", 48.30, 38.20), "mariupol": ("Mariupol", 47.10, 37.55),
- "bakhmut": ("Bakhmut", 48.60, 38.00), "avdiivka": ("Avdiivka", 48.14, 37.75),
- "pokrovsk": ("Pokrovsk", 48.28, 37.18), "kupiansk": ("Kupiansk", 49.71, 37.62),
- "sumy": ("Sumy", 50.91, 34.80), "chernihiv": ("Chernihiv", 51.49, 31.29),
- "crimea": ("Crimea", 45.30, 34.40), "sevastopol": ("Sevastopol", 44.62, 33.53),
- "moscow": ("Moscow", 55.75, 37.62), "kremlin": ("Moscow", 55.75, 37.62),
- "belgorod": ("Belgorod", 50.60, 36.59), "kursk region": ("Kursk", 51.73, 36.19),
- "rostov": ("Rostov-on-Don", 47.24, 39.71), "novorossiysk": ("Novorossiysk", 44.72, 37.77),
- "st petersburg": ("St Petersburg", 59.94, 30.31), "vladivostok": ("Vladivostok", 43.12, 131.89),
- # --- Israel, Palestine, Lebanon, Syria ---
- "gaza city": ("Gaza City", 31.51, 34.45), "gaza strip": ("Gaza", 31.42, 34.35),
- "gaza": ("Gaza", 31.42, 34.35), "rafah": ("Rafah", 31.29, 34.25),
- "khan younis": ("Khan Younis", 31.34, 34.30), "deir al-balah": ("Deir al-Balah", 31.42, 34.35),
- "west bank": ("West Bank", 31.95, 35.30), "jenin": ("Jenin", 32.46, 35.30),
- "nablus": ("Nablus", 32.22, 35.26), "hebron": ("Hebron", 31.53, 35.10),
- "ramallah": ("Ramallah", 31.90, 35.21), "jerusalem": ("Jerusalem", 31.78, 35.22),
- "tel aviv": ("Tel Aviv", 32.09, 34.78), "haifa": ("Haifa", 32.79, 34.99),
- "golan": ("Golan Heights", 32.95, 35.75), "sderot": ("Sderot", 31.52, 34.60),
- "beirut": ("Beirut", 33.89, 35.50), "south lebanon": ("South Lebanon", 33.30, 35.40),
- "tyre": ("Tyre", 33.27, 35.20), "baalbek": ("Baalbek", 34.01, 36.21),
- "damascus": ("Damascus", 33.51, 36.29), "aleppo": ("Aleppo", 36.20, 37.13),
- "idlib": ("Idlib", 35.93, 36.63), "homs": ("Homs", 34.73, 36.71),
- "latakia": ("Latakia", 35.52, 35.79), "deir ez-zor": ("Deir ez-Zor", 35.34, 40.14),
- "hasakah": ("Hasakah", 36.50, 40.75), "rojava": ("North-east Syria", 36.40, 40.70),
- # --- Iraq, Iran, Gulf, Yemen ---
- "baghdad": ("Baghdad", 33.31, 44.36), "mosul": ("Mosul", 36.35, 43.13),
- "erbil": ("Erbil", 36.19, 44.01), "basra": ("Basra", 30.51, 47.78),
- "fallujah": ("Fallujah", 33.35, 43.78), "kirkuk": ("Kirkuk", 35.47, 44.39),
- "tehran": ("Tehran", 35.69, 51.39), "isfahan": ("Isfahan", 32.65, 51.67),
- "natanz": ("Natanz", 33.72, 51.73), "fordow": ("Fordow", 34.88, 50.99),
- "bandar abbas": ("Bandar Abbas", 27.19, 56.28), "strait of hormuz": ("Strait of Hormuz", 26.57, 56.25),
- "riyadh": ("Riyadh", 24.71, 46.68), "jeddah": ("Jeddah", 21.49, 39.19),
- "doha": ("Doha", 25.29, 51.53), "al udeid": ("Al Udeid air base", 25.12, 51.32),
- "abu dhabi": ("Abu Dhabi", 24.45, 54.38), "dubai": ("Dubai", 25.20, 55.27),
- "manama": ("Manama", 26.23, 50.59), "kuwait city": ("Kuwait City", 29.38, 47.99),
- "muscat": ("Muscat", 23.59, 58.41),
- "sanaa": ("Sanaa", 15.37, 44.19), "sana'a": ("Sanaa", 15.37, 44.19),
- "aden": ("Aden", 12.79, 45.02), "hodeidah": ("Hodeidah", 14.80, 42.95),
- "marib": ("Marib", 15.46, 45.32), "bab el-mandeb": ("Bab el-Mandeb", 12.58, 43.33),
- "red sea": ("Red Sea", 20.00, 38.00),
- # --- Turkey, Caucasus, Central Asia, Afghanistan ---
- "ankara": ("Ankara", 39.93, 32.86), "istanbul": ("Istanbul", 41.01, 28.98),
- "incirlik": ("Incirlik air base", 37.00, 35.43), "diyarbakir": ("Diyarbakır", 37.91, 40.24),
- "yerevan": ("Yerevan", 40.18, 44.51), "baku": ("Baku", 40.41, 49.87),
- "nagorno-karabakh": ("Nagorno-Karabakh", 39.82, 46.75), "karabakh": ("Nagorno-Karabakh", 39.82, 46.75),
- "tbilisi": ("Tbilisi", 41.72, 44.78), "abkhazia": ("Abkhazia", 43.00, 41.00),
- "south ossetia": ("South Ossetia", 42.35, 43.97),
- "kabul": ("Kabul", 34.53, 69.17), "kandahar": ("Kandahar", 31.61, 65.71),
- "herat": ("Herat", 34.35, 62.20), "jalalabad": ("Jalalabad", 34.43, 70.45),
- "dushanbe": ("Dushanbe", 38.56, 68.79), "tashkent": ("Tashkent", 41.30, 69.24),
- "almaty": ("Almaty", 43.24, 76.89), "astana": ("Astana", 51.17, 71.45),
- # --- South Asia ---
- "islamabad": ("Islamabad", 33.68, 73.05), "rawalpindi": ("Rawalpindi", 33.60, 73.04),
- "karachi": ("Karachi", 24.86, 67.01), "peshawar": ("Peshawar", 34.01, 71.58),
- "quetta": ("Quetta", 30.18, 66.98), "balochistan": ("Balochistan", 28.50, 65.50),
- "kashmir": ("Kashmir", 34.08, 74.80), "srinagar": ("Srinagar", 34.08, 74.80),
- "line of control": ("Line of Control", 34.20, 74.20),
- "new delhi": ("New Delhi", 28.61, 77.21), "mumbai": ("Mumbai", 19.08, 72.88),
- "manipur": ("Manipur", 24.66, 93.91), "assam": ("Assam", 26.20, 92.94),
- "dhaka": ("Dhaka", 23.81, 90.41), "chittagong hill tracts": ("Chittagong Hill Tracts", 22.60, 92.20),
- "colombo": ("Colombo", 6.93, 79.86), "kathmandu": ("Kathmandu", 27.72, 85.32),
- # --- East & Southeast Asia ---
- "beijing": ("Beijing", 39.90, 116.41), "shanghai": ("Shanghai", 31.23, 121.47),
- "taiwan strait": ("Taiwan Strait", 24.50, 119.50), "taipei": ("Taipei", 25.03, 121.57),
- "kinmen": ("Kinmen", 24.44, 118.32), "south china sea": ("South China Sea", 13.00, 114.00),
- "spratly": ("Spratly Islands", 9.50, 114.00), "paracel": ("Paracel Islands", 16.50, 112.00),
- "scarborough shoal": ("Scarborough Shoal", 15.15, 117.76),
- "senkaku": ("Senkaku Islands", 25.75, 123.48), "diaoyu": ("Senkaku Islands", 25.75, 123.48),
- "xinjiang": ("Xinjiang", 41.00, 85.00), "tibet": ("Tibet", 31.00, 88.00),
- "pyongyang": ("Pyongyang", 39.04, 125.76), "yongbyon": ("Yongbyon", 39.80, 125.75),
- "panmunjom": ("Panmunjom", 37.96, 126.68), "seoul": ("Seoul", 37.57, 126.98),
- "tokyo": ("Tokyo", 35.68, 139.69), "okinawa": ("Okinawa", 26.34, 127.80),
- "guam": ("Guam", 13.44, 144.79), "manila": ("Manila", 14.60, 120.98),
- "mindanao": ("Mindanao", 7.50, 124.50), "jakarta": ("Jakarta", -6.21, 106.85),
- "west papua": ("West Papua", -4.00, 138.00), "papua": ("Papua", -4.00, 138.00),
- "naypyidaw": ("Naypyidaw", 19.75, 96.10), "yangon": ("Yangon", 16.87, 96.20),
- "rakhine": ("Rakhine State", 20.10, 93.50), "kachin": ("Kachin State", 25.80, 97.40),
- "karen state": ("Karen State", 17.30, 97.70), "shan state": ("Shan State", 21.50, 98.00),
- "bangkok": ("Bangkok", 13.76, 100.50), "hanoi": ("Hanoi", 21.03, 105.85),
- "phnom penh": ("Phnom Penh", 11.56, 104.92),
- # --- Africa ---
- "khartoum": ("Khartoum", 15.50, 32.56), "omdurman": ("Omdurman", 15.65, 32.48),
- "port sudan": ("Port Sudan", 19.62, 37.22), "darfur": ("Darfur", 13.00, 24.00),
- "el fasher": ("El Fasher", 13.63, 25.35), "nyala": ("Nyala", 12.05, 24.88),
- "juba": ("Juba", 4.85, 31.58), "addis ababa": ("Addis Ababa", 9.03, 38.74),
- "tigray": ("Tigray", 14.00, 38.50), "amhara": ("Amhara", 11.50, 38.00),
- "mekelle": ("Mekelle", 13.50, 39.47), "asmara": ("Asmara", 15.34, 38.93),
- "mogadishu": ("Mogadishu", 2.05, 45.32), "kismayo": ("Kismayo", -0.36, 42.55),
- "puntland": ("Puntland", 8.50, 49.00), "nairobi": ("Nairobi", -1.29, 36.82),
- "kinshasa": ("Kinshasa", -4.44, 15.27), "goma": ("Goma", -1.68, 29.22),
- "north kivu": ("North Kivu", -0.80, 29.00), "south kivu": ("South Kivu", -3.00, 28.30),
- "bukavu": ("Bukavu", -2.51, 28.86), "ituri": ("Ituri", 1.80, 29.90),
- "bangui": ("Bangui", 4.39, 18.56), "n'djamena": ("N'Djamena", 12.13, 15.06),
- "bamako": ("Bamako", 12.64, -8.00), "gao": ("Gao", 16.27, -0.04),
- "timbuktu": ("Timbuktu", 16.77, -3.01), "ouagadougou": ("Ouagadougou", 12.37, -1.52),
- "niamey": ("Niamey", 13.51, 2.13), "lake chad": ("Lake Chad basin", 13.00, 14.00),
- "abuja": ("Abuja", 9.06, 7.49), "borno": ("Borno State", 11.80, 13.10),
- "maiduguri": ("Maiduguri", 11.83, 13.15), "lagos": ("Lagos", 6.52, 3.38),
- "tripoli libya": ("Tripoli", 32.89, 13.19), "benghazi": ("Benghazi", 32.12, 20.07),
- "cairo": ("Cairo", 30.04, 31.24), "sinai": ("Sinai", 29.50, 33.80),
- "cabo delgado": ("Cabo Delgado", -12.50, 39.50), "maputo": ("Maputo", -25.97, 32.57),
- "harare": ("Harare", -17.83, 31.05), "pretoria": ("Pretoria", -25.75, 28.19),
- "johannesburg": ("Johannesburg", -26.20, 28.05), "cape town": ("Cape Town", -33.92, 18.42),
- # --- Europe ---
- "brussels": ("Brussels", 50.85, 4.35), "the hague": ("The Hague", 52.08, 4.31),
- "geneva": ("Geneva", 46.20, 6.14), "vienna": ("Vienna", 48.21, 16.37),
- "london": ("London", 51.51, -0.13), "paris": ("Paris", 48.86, 2.35),
- "berlin": ("Berlin", 52.52, 13.40), "ramstein": ("Ramstein air base", 49.44, 7.60),
- "rome": ("Rome", 41.90, 12.50), "madrid": ("Madrid", 40.42, -3.70),
- "warsaw": ("Warsaw", 52.23, 21.01), "rzeszow": ("Rzeszów", 50.04, 22.00),
- "kaliningrad": ("Kaliningrad", 54.71, 20.51), "suwalki": ("Suwałki gap", 54.10, 23.00),
- "minsk": ("Minsk", 53.90, 27.57), "chisinau": ("Chișinău", 47.01, 28.86),
- "transnistria": ("Transnistria", 47.20, 29.20), "vilnius": ("Vilnius", 54.69, 25.28),
- "riga": ("Riga", 56.95, 24.11), "tallinn": ("Tallinn", 59.44, 24.75),
- "helsinki": ("Helsinki", 60.17, 24.94), "stockholm": ("Stockholm", 59.33, 18.07),
- "oslo": ("Oslo", 59.91, 10.75), "gotland": ("Gotland", 57.50, 18.50),
- "belgrade": ("Belgrade", 44.79, 20.45), "pristina": ("Pristina", 42.66, 21.16),
- "sarajevo": ("Sarajevo", 43.86, 18.41), "black sea": ("Black Sea", 43.40, 34.30),
- "baltic sea": ("Baltic Sea", 57.00, 19.00), "arctic circle": ("Arctic", 70.00, 20.00),
- # --- Americas ---
- "washington": ("Washington DC", 38.91, -77.04), "pentagon": ("The Pentagon", 38.87, -77.06),
- "white house": ("White House", 38.90, -77.04), "new york": ("New York", 40.71, -74.01),
- "guantanamo": ("Guantánamo Bay", 19.90, -75.15), "diego garcia": ("Diego Garcia", -7.31, 72.41),
- "ottawa": ("Ottawa", 45.42, -75.70), "mexico city": ("Mexico City", 19.43, -99.13),
- "bogota": ("Bogotá", 4.71, -74.07), "bogotá": ("Bogotá", 4.71, -74.07),
- "caracas": ("Caracas", 10.49, -66.88), "essequibo": ("Essequibo", 6.00, -59.00),
- "port-au-prince": ("Port-au-Prince", 18.59, -72.31), "havana": ("Havana", 23.11, -82.37),
- "brasilia": ("Brasília", -15.79, -47.88), "brasília": ("Brasília", -15.79, -47.88),
- "buenos aires": ("Buenos Aires", -34.60, -58.38), "santiago": ("Santiago", -33.45, -70.67),
- "lima": ("Lima", -12.05, -77.04), "quito": ("Quito", -0.18, -78.47),
- "guayaquil": ("Guayaquil", -2.19, -79.89), "tegucigalpa": ("Tegucigalpa", 14.07, -87.19),
- "san salvador": ("San Salvador", 13.69, -89.19), "guatemala city": ("Guatemala City", 14.63, -90.51),
- # --- Oceania ---
- "canberra": ("Canberra", -35.28, 149.13), "darwin": ("Darwin", -12.46, 130.85),
- "wellington": ("Wellington", -41.29, 174.78), "noumea": ("Nouméa", -22.28, 166.46),
- "nouméa": ("Nouméa", -22.28, 166.46), "bougainville": ("Bougainville", -6.20, 155.20),
- "port moresby": ("Port Moresby", -9.44, 147.18), "honiara": ("Honiara", -9.43, 159.95),
-}
-
-_AREA_WORDS = ("state", "region", "sea", "strait", "basin", "islands", "gap", "arctic",
-               "heights", "tracts", "province", "peninsula", "shoal", "circle")
-_AREA_NAMES = {"Darfur", "Tigray", "Amhara", "Donbas", "Crimea", "Kashmir", "Balochistan",
-               "Xinjiang", "Tibet", "Sinai", "Papua", "West Papua", "North-east Syria",
-               "Puntland", "Nagorno-Karabakh", "Abkhazia", "South Ossetia", "West Bank",
-               "Gaza", "Transnistria", "Ituri", "Cabo Delgado", "Mindanao",
-               "North Kivu", "South Kivu", "Golan Heights", "Senkaku Islands",
-               "South Lebanon", "Line of Control", "Manipur", "Assam", "Gotland", "Okinawa",
-               "Guam", "Bougainville", "Kinmen", "Essequibo"}
-
-_AREA_NAMES = {"Darfur", "Tigray", "Amhara", "Donbas", "Crimea", "Kashmir", "Balochistan",
-               "Xinjiang", "Tibet", "Sinai", "Papua", "West Papua", "North-east Syria",
-               "Puntland", "Nagorno-Karabakh", "Abkhazia", "South Ossetia", "West Bank",
-               "Gaza", "Transnistria", "Ituri", "Cabo Delgado", "Mindanao",
-               "North Kivu", "South Kivu", "Golan Heights", "Senkaku Islands",
-               "South Lebanon", "Line of Control", "Manipur", "Assam", "Gotland", "Okinawa",
-               "Guam", "Bougainville", "Kinmen", "Essequibo"}
+# The placement itself lives in indigenous_places.py: which country a story is
+# about, then where inside it. This file keeps the taxonomy (GEO3) and the
+# points for its regions, subregions and places (COORDS) and hands both over.
+try:
+    import indigenous_places
+    PLACER = indigenous_places.Placer(GEO3, COORDS, galaxy_places if _GAZETTEER else None)
+except Exception as _exc:                       # noqa: BLE001
+    print("  ! placement layer unavailable (%s); stories will carry no pin" % _exc,
+          file=sys.stderr)
+    PLACER = None
 
 
-def _rank(label):
-    low = label.lower()
-    if label in _AREA_NAMES or any(w in low for w in _AREA_WORDS):
-        return 0          # an area
-    return 1              # a point: city, base, facility
+def place_row(row):
+    """Fill a row's point and its place in the taxonomy from its own text.
 
-PRECISE_C = sorted(
-    ((term, label, lat, lon, _compile(term), _rank(label))
-     for term, (label, lat, lon) in PRECISE.items()),
-    key=lambda row: (-row[5], -len(row[0])))   # points before areas, longest term first
-
-LOCATIVE = [
- " in ", " im ", " en ", " au ", " aux ", " a ", " à ", " al ", " nel ", " nella ",
- " on ", " over ", " near ", " into ", " inside ", " across ", " throughout ",
- " sur ", " dans ", " van ", " naar ", " uit ", " w ", " na ", " do ", " em ", " no ",
- " v ", " в ", " на ", " у ", " до ", " στη", " στο", " την ", " στην ",
- "في ", "ب", "ל", "ב", "ที่", "ใน", "在", "で", "へ", "에서", "로",
-]
-_LOC_MAX = 12          # how far back to look for the marker
-
-
-def _first_pos(text, compiled):
-    """Where a place's terms first appear in the text, or None."""
-    best = None
-    for c in compiled:
-        if isinstance(c, str):
-            i = text.find(c)
-        else:
-            mo = c.search(text)
-            i = mo.start() if mo else -1
-        if i >= 0 and (best is None or i < best):
-            best = i
-    return best
-
-def _is_scene(text, pos):
-    """True when the name at this position is preceded by a locative marker."""
-    if pos is None:
-        return False
-    window = text[max(0, pos - _LOC_MAX):pos]
-    return any(mark in window for mark in LOCATIVE)
-
-def precise_for(text):
-    """A city, province, base or waterway named in the story. Checked before the
-    country layer so a headline about Kharkiv is pinned on Kharkiv rather than
-    the middle of Ukraine. Longest term wins."""
-    for term, label, lat, lon, rx, _rk in PRECISE_C:
-        if hit(text, [rx]):
-            return label, [lat, lon]
-    return None, None
-
-def scene_first(text, places):
-    """Reorder matched places so any marked as the scene of the story lead."""
-    if len(places) < 2:
-        return places
-    terms = {}
-    for _rid, _rl, sublist in GEO3_C:
-        for _sid, _sl, plist in sublist:
-            for pid, _pl, compiled in plist:
-                if pid in places:
-                    terms[pid] = compiled
-    scene, rest = [], []
-    for pid in places:
-        (scene if _is_scene(text, _first_pos(text, terms.get(pid, []))) else rest).append(pid)
-    return scene + rest
-
-
-# --------------------------------------------------------------------------
-# The gazetteer answers with a country; this wire's taxonomy is keyed on ids
-# whose leading token is that country's ISO-2. Filing a placed story under its
-# region is therefore a lookup, not a guess. Where a country is split across
-# several places, only region and subregion are filled: which of the places a
-# story belongs to is a question the country code cannot answer.
-# --------------------------------------------------------------------------
-ISO_REGION = {}
-for _rid, _rlabel, _subs in GEO3:
-    for _sid, _slabel, _places in _subs:
-        for _pid, _plabel, _terms in _places:
-            _iso = _pid.split("-")[0].lower()
-            if len(_iso) == 2:
-                ISO_REGION.setdefault(_iso, (_rid, _sid))
-
-
-def file_by_country(row, cc):
-    """Put a gazetteer-placed story in its region, if the wire has one."""
-    if not cc:
-        return
-    hit = ISO_REGION.get(str(cc).lower())
-    if not hit:
-        return
-    rid, sid = hit
-    if not row.get("w") or row["w"] == ["unlocated"]:
-        row["w"] = [rid]
-    if not row.get("sr") or row["sr"] == ["unlocated"]:
-        row["sr"] = [sid]
-
-
-
-def country_for(raw, locale=None):
-    """The ISO-2 the placement resolved to, or None."""
-    if not _GAZETTEER:
-        return None
-    try:
-        return galaxy_places.resolve_full(raw, locale)[4]
-    except Exception:
-        return None
-
-
-def point_for(text, places, subs, regions, locale=None, raw=None):
-    """The most specific point a story resolved to.
-
-    The order is deliberate. This wire's own curated table goes first: it holds
-    the places this subject actually turns up and the country list it was
-    written against, and it beats a general gazetteer on its own ground. The
-    shared gazetteer follows but only overrides at the settlement level, so a
-    headline naming Kharkiv pins on Kharkiv rather than the middle of Ukraine,
-    while a country reading from this wire's own table still wins over a
-    country reading from the gazetteer. Then the bodies that stand for a
-    jurisdiction without naming it — EFSA is a European story, ANVISA a
-    Brazilian one. Last, and weakest, the country the source itself reports
-    from.
-
-    Returns (label_or_None, point_or_None, approx). approx is True only for
-    that last case, where nothing in the story placed it and the point is the
-    reporting locale rather than the scene. The page draws those hollow.
+    Run on every row on every harvest, retained rows included, so a change to
+    the placement layer reaches the whole wire at the next run instead of
+    waiting 45 days for old rows to age out, and so nothing a previous run
+    guessed is ever fed back in as if the story had said it.
     """
-    label, point = precise_for(text)
-    if point:
-        return label, point, False
-
-    glabel, gpoint, grank = None, None, -1
-    if _GAZETTEER:
-        glabel, gpoint, grank, _approx = galaxy_places.resolve_ranked(raw or text)
-        if grank == 3:
-            return glabel, gpoint, False
-
-    places = scene_first(text, places)
-    for level in (places, subs, regions):
-        for pid in level:
-            if pid in COORDS:
-                return None, COORDS[pid], False
-
-    if gpoint:
-        return glabel, gpoint, False
-
-    if _GAZETTEER and locale:
-        llabel, lpoint, _lrank, lapprox = galaxy_places.resolve_ranked("", locale)
-        if lpoint:
-            return llabel, lpoint, lapprox
-
-    return None, None, False
+    if PLACER is None:
+        row["pn"], row["ll"], row["pa"] = None, None, False
+        row["w"], row["sr"], row["pl"] = ["unlocated"], ["unlocated"], ["unlocated"]
+        return
+    got = PLACER.place(row.get("t") or "", row.get("s") or "", row.get("o") or "",
+                       row.get("g"), row.get("gl"))
+    row["pn"], row["ll"], row["pa"] = got["label"], got["ll"], got["approx"]
+    row["w"], row["sr"], row["pl"] = got["regions"], got["subs"], got["places"]
+    # "a named place" in the evidence score follows the placement: a retained
+    # row whose pin changed must not keep a point for a place it never named
+    if isinstance(row.get("y"), list):
+        named = bool(row["ll"]) and not row["pa"]
+        if named and "located" not in row["y"]:
+            row["y"].append("located")
+            row["p"] = (row.get("p") or 0) + 1
+        elif not named and "located" in row["y"]:
+            row["y"].remove("located")
+            row["p"] = max(0, (row.get("p") or 0) - 1)
 
 
 def load_sources():
@@ -1385,8 +1095,10 @@ def run(dry_run=False, fixtures=None):
                     continue
                 if not relevant(text):
                     continue
-                regions, subs, places = places_for(text)
-                total, reasons = pressure(text, src["standing"], regions != ["unlocated"])
+                row["gl"] = src.get("gl")
+                place_row(row)
+                total, reasons = pressure(text, src["standing"],
+                                          bool(row["ll"]) and not row["pa"])
                 # No silent default. This used to read `or ["territory"]`,
                 # which filed 112 of 175 stories under a subject none of them
                 # had matched and made the wire's own subject counts a fiction —
@@ -1398,15 +1110,6 @@ def run(dry_run=False, fixtures=None):
                     refused += 1
                     continue
                 row["x"] = subjects
-                row["w"] = regions
-                row["sr"] = subs
-                row["pl"] = places
-                row["gl"] = src.get("gl")
-                _raw = (row["t"] or "") + " " + (row.get("s") or "")
-                row["pn"], row["ll"], row["pa"] = point_for(
-                    text, places, subs, regions, src.get("gl"), _raw)
-                if row["ll"]:
-                    file_by_country(row, country_for(_raw, src.get("gl")))
                 row["p"] = total
                 row["y"] = reasons
                 row["st"] = src["standing"]
@@ -1422,20 +1125,8 @@ def run(dry_run=False, fixtures=None):
     for row in previous:
         if "x" not in row:
             continue
-        # A retained story is placed again rather than carried forward with the
-        # answer it happened to get the day it was first read. RETAIN_DAYS is
-        # 45, so without this a change to the placement layer takes a month and
-        # a half to reach the map, and a story never re-fetched keeps its first
-        # answer for good. Rows already holding a point resolved from their own
-        # text are left alone; only the unplaced and the source-country
-        # approximations are reconsidered.
-        if not row.get("ll") or row.get("pa"):
-            _raw = ((row.get("t") or "") + " " + (row.get("s") or ""))
-            row["pn"], row["ll"], row["pa"] = point_for(
-                _raw.lower(), row.get("pl") or [], row.get("sr") or [],
-                row.get("w") or [], row.get("gl"), _raw)
-            if row["ll"]:
-                file_by_country(row, country_for(_raw, row.get("gl")))
+        # A retained story is placed again, every run, from its own text.
+        place_row(row)
         absorb(row)
 
     cutoff = int(time.time() * 1000) - RETAIN_DAYS * 86400000

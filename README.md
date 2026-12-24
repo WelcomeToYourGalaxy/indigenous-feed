@@ -62,13 +62,42 @@ At **3** or more the row is marked well documented, and the *Evidence* filter na
 
 ## Region, three levels deep
 
-Placement runs region → subregion → place: 10 regions, 26 subregions, 134 places. Pick a region and
+Placement runs region → subregion → place: 10 regions, 26 subregions, 139 places. Pick a region and
 a second row opens with its subregions; pick one and a third lists the places inside it. Latin
 America → Amazon Basin → Brazilian Amazon. Oceania → Australia → Northern Australia. Europe →
 Nordic & Arctic Europe → Sweden. A story naming a place files under everything above it, and each
 row is labelled with the most specific placement known.
 
 Every chip carries its own count, so an empty subregion shows as empty rather than vanishing.
+
+## Where the pin goes
+
+`indigenous_places.py` places each story in two steps.
+
+1. **Which country.** Only from what the story says: a country's name, a state or province that
+   belongs to one country, a people or territory in this wire's tables, or a term from one
+   country's Indigenous law and politics (*Adivasi*, *terra indígena*, *native title*, *masyarakat
+   adat*, *First Nation*, *tribal sovereignty*).
+2. **Where inside it.** A town, a named territory, a state, an area or the country itself, most
+   specific first, and only a place that lies in the country from step 1.
+
+A place name the rest of the story does not back is not used. That rule is what keeps "Ontario"
+off Ontario, California; "Lok Sabha" off Sabha, Libya; "for Sale" off Salé, Morocco; and the
+Indonesian word *lima* (five) off Lima, Peru. A name inside a longer name is dropped, so "New
+Mexico" is not Mexico and "British Columbia" is not Colombia.
+
+A story that names no place gets a pin only when its outlet belongs to one place (APTN is
+Canadian, Radio Temuco is in Temuco). That pin is drawn hollow. The Google News edition a story
+came through is not used: the English, Spanish and Portuguese editions carry each other's
+stories, which is how Australian stories ended up on Washington. Anything else stays in the list
+without a pin.
+
+Every story is placed again on every run, so a change to these tables reaches the whole wire at
+the next harvest.
+
+The tables to grow are near the top of `indigenous_places.py`: `CUES` (terms that belong to one
+country), `SPOTS` (territories and sites with their coordinates), `MASKS` (names that look like
+places and are not) and `OUTLET_HOME`.
 
 ## Ten subjects
 
@@ -81,7 +110,11 @@ heritage & language, Health & wellbeing, Recognition & self-rule.
 | File | Path in repo | What it is |
 |---|---|---|
 | `index.html` | `/index.html` | The feed page. Pages serves the repo root, so it must carry this name. |
-| `harvest_indigenous.py` | `/harvest_indigenous.py` | The harvester. Self-contained. |
+| `harvest_indigenous.py` | `/harvest_indigenous.py` | The harvester. |
+| `indigenous_places.py` | `/indigenous_places.py` | Placement: which country, then where in it. |
+| `divisions.json.gz` | `/divisions.json.gz` | States, provinces and regions of every country, from Natural Earth (public domain). |
+| `build_divisions.py` | `/build_divisions.py` | Rebuilds `divisions.json.gz`. Only needed to refresh it. |
+| `galaxy_places.py`, `places.json.gz` | `/` | The town gazetteer shared with the other feeds. |
 | `sources_indigenous.json` | `/sources_indigenous.json` | The wire list, with each wire's standing. |
 | `wire_indigenous.json` | `/wire_indigenous.json` | The output the page reads. Empty placeholder until the first run. Never hand-edit. |
 | `indigenous-feed-weebly-embed.html` | `/indigenous-feed-weebly-embed.html` | The page wrapped for a Weebly Embed Code element. |

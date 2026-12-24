@@ -7,6 +7,8 @@ on:
   push:
     paths:
       - "harvest_indigenous.py"
+      - "indigenous_places.py"
+      - "divisions.json.gz"
       - "sources_indigenous.json"
       - ".github/workflows/harvest.yml"
 
